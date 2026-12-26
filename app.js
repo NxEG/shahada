@@ -68,6 +68,39 @@
     return { pt: Math.max(MIN_PT, Math.floor(best * 2) / 2), tooLong: measureWidth(text, MIN_PT) > availablePx };
   }
 
+
+  /* ── ختم الشهادة: نجمة مششّرة + دايرة داخلية + علامة ✓ (SVG بخطوط) ── */
+  function buildSeal() {
+    var size = 30;   // mm
+    var spikes = 24;
+    var pts = [];
+    for (var i = 0; i < spikes * 2; i++) {
+      var r = i % 2 === 0 ? 49 : 36;
+      var a = (Math.PI * i) / spikes;
+      pts.push((50 + r * Math.sin(a)).toFixed(2) + ',' + (50 - r * Math.cos(a)).toFixed(2));
+    }
+    var pts2 = [];
+    for (var j = 0; j < spikes * 2; j++) {
+      var r2 = j % 2 === 0 ? 46 : 36.5;
+      var a2 = (Math.PI * j) / spikes;
+      pts2.push((50 + r2 * Math.sin(a2)).toFixed(2) + ',' + (50 - r2 * Math.cos(a2)).toFixed(2));
+    }
+    var wrap = document.createElement('div');
+    wrap.className = 'seal';
+    wrap.style.width = size + 'mm';
+    wrap.style.height = size + 'mm';
+    wrap.innerHTML =
+      '<svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true">' +
+        '<polygon points="' + pts.join(' ') + '" fill="#C9A227"/>' +
+        '<polygon points="' + pts2.join(' ') + '" fill="#D9B33C"/>' +
+        '<circle cx="50" cy="50" r="31" fill="#FBF7EE"/>' +
+        '<circle cx="50" cy="50" r="31" fill="none" stroke="#9d7c14" stroke-width="2"/>' +
+        '<path d="M36 51l9 9 19-21" fill="none" stroke="#9d7c14" stroke-width="6.5" ' +
+          'stroke-linecap="round" stroke-linejoin="round"/>' +
+      '</svg>';
+    return wrap;
+  }
+
   /* ── بناء شهادة ── */
   function buildSheet(name, opts) {
     var size = SIZES[opts.size];
@@ -82,19 +115,19 @@
     main.className = 'main';
 
     if (opts.template !== 'plain') {
-      var medal = document.createElement('div');
-      medal.className = 'medal';
-      main.appendChild(medal);
+      main.appendChild(buildSeal());
     }
 
+    var headBlock = document.createElement('div');
+    headBlock.className = 'headblock';
     var head = document.createElement('div');
     head.className = 'head';
     head.textContent = opts.title || 'شهادة تقدير';
-    main.appendChild(head);
-
+    headBlock.appendChild(head);
     var rule = document.createElement('div');
     rule.className = 'rule';
-    main.appendChild(rule);
+    headBlock.appendChild(rule);
+    main.appendChild(headBlock);
 
     var lead = document.createElement('div');
     lead.className = 'lead';
@@ -125,8 +158,8 @@
     sign.appendChild(line);
     sign.appendChild(signText);
     inner.appendChild(main);
-    meta.appendChild(dateEl);
-    meta.appendChild(sign);
+    meta.appendChild(sign);   // يمين: بداية القراءة
+    meta.appendChild(dateEl); // شمال
     inner.appendChild(meta);
 
     sheet.appendChild(inner);
