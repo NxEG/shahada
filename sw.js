@@ -1,4 +1,4 @@
-const CACHE = 'shahada-v1';
+const CACHE = 'shahada-v2';
 const ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'icon.svg', 'privacy.html', 'licenses.html',
   'fonts/cairo-400.woff2', 'fonts/cairo-600.woff2', 'fonts/cairo-700.woff2'];

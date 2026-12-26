@@ -1,6 +1,6 @@
 # BUILD — بصمة البناء (كل ملف لوحده)
 zip: shahada.zip
-zip_sha256: 1c172656ee4dbc3ed0ee18c5a5108efe5fb7f9dea279024147534b728c038c40
+zip_sha256: f76bdbc47034784e8a31453228ecfe8bb9083bbd0e60d102903358f84dcb9888
 zip_bytes: 59110
 fetch_calls_app_code: 0
 fetch_calls_service_worker: 1  (same-origin cache only)
@@ -24,4 +24,4 @@ privacy.html           205f8d5a551f285e69eb9737be372f3f82a5a8bce6ba0f3cf9fe02b71
 robots.txt             b3b553c909955e0000e324b6f54a34c9dc8ce3114dc15520b40ffb299d748641
 sitemap.xml            ea8efdc2cb525f292f3f4a010ab47ee193d0b3f78c7a4348f4009b851f5e6eed
 styles.css             689a862ab7c45b00344c27ca904055dcdda9a3784c75ba59117f2ba770553268
-sw.js                  9790f20fec8951b6f34c604d1579708fbee3892e8407634e423a08cc76e64928
+sw.js                  5ee6f7c980fbe91fbe14f470061563c57f43111a4246bed643f3060883359fd4
