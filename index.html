@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شهادة — مولّد شهادات تقدير عربية بدون إنترنت</title>
+<meta name="description" content="اعمل شهادات تقدير وحضور عربية بضغطة: الصق الأسماء، اختار قالب، اطبع أو احفظ PDF. الأسماء بتفضل على جهازك بدون رفع ولا حساب.">
+<link rel="canonical" href="https://nxeg.github.io/shahada/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40" width="30" height="30"><rect x="5" y="6" width="30" height="22" rx="3" fill="#FBF7EE" stroke="#C9A227" stroke-width="2"/><circle cx="20" cy="28" r="6" fill="#C9A227"/><path d="M17 32l3 5 3-5z" fill="#12233A"/></svg>
+    </span>
+    <div>
+      <h1>شهادة</h1>
+      <p class="tag">شهادات تقدير وحضور عربية — على جهازك، بدون حساب.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" aria-label="الإعدادات">
+    <div class="field">
+      <label for="names">الأسماء — اسم فى كل سطر</label>
+      <textarea id="names" rows="7" spellcheck="false" placeholder="محمد أحمد عبد الله&#10;سارة على حسن&#10;عبد الرحمن محمد عبد الرحمن السيد"></textarea>
+      <div class="field-foot">
+        <span id="count" class="count">٠ اسم</span>
+        <button type="button" id="clearBtn" class="linkish">امسح</button>
+      </div>
+      <p class="privacy"><strong>🔒 مفيش رفع:</strong> الأسماء دى بتفضل على جهازك، ومش بتتبعت لأى سيرفر ولا بتتحفظ عند حد.</p>
+    </div>
+
+    <div class="field">
+      <span class="label">القالب</span>
+      <div class="templates" id="templates" role="radiogroup" aria-label="القالب"></div>
+    </div>
+
+    <div class="field two">
+      <div>
+        <label for="size">المقاس</label>
+        <select id="size">
+          <option value="a4" selected>A4 — ٢١٠×٢٩٧ مم</option>
+          <option value="a5">A5 — ١٤٨×٢١٠ مم</option>
+        </select>
+      </div>
+      <div>
+        <label for="date">التاريخ</label>
+        <input id="date" type="text" inputmode="text" autocomplete="off" placeholder="٢٦ ديسمبر ٢٠٢٦">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="title">عنوان الشهادة</label>
+      <input id="title" value="شهادة تقدير">
+    </div>
+
+    <div class="field">
+      <label for="body">نص الشهادة</label>
+      <input id="body" value="أتمّ بنجاح دورة اللغة العربية للمستوى الأول">
+    </div>
+
+    <div class="field">
+      <label for="sign">الجهة / التوقيع</label>
+      <input id="sign" value="مركز التدريب">
+    </div>
+
+    <button type="button" id="printBtn" class="primary">طباعة / حفظ PDF</button>
+    <p class="printnote">فى حوار الطباعة: خلي <strong>الهوامش = None</strong> وشيل علامة <strong>الرأس والتذييل</strong> — وإلا الشهادة تزحف لصفحة تانية.</p>
+  </section>
+
+  <section class="stage-wrap" aria-label="المعاينة">
+    <div class="stage-bar">
+      <button type="button" id="prevBtn" class="nav" aria-label="السابق">›</button>
+      <span id="pos" class="pos">١ من ١</span>
+      <button type="button" id="nextBtn" class="nav" aria-label="التالى">‹</button>
+      <span id="fitWarn" class="fitwarn" hidden></span>
+    </div>
+    <div id="stage" class="stage"></div>
+  </section>
+</main>
+
+<div id="printArea" aria-hidden="true"></div>
+<style id="pageSize">@page { size: A4 portrait; margin: 0; }</style>
+
+<script src="app.js"></script>
+</body>
+</html>
