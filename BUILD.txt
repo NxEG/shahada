@@ -1,16 +1,16 @@
 # BUILD — بصمة البناء (كل ملف لوحده)
 zip: shahada.zip
-zip_sha256: f76bdbc47034784e8a31453228ecfe8bb9083bbd0e60d102903358f84dcb9888
-zip_bytes: 59110
+zip_sha256: 8fd45e9d75d31a6efbf1e8a56d29d88a545c648f4b3af40fccef55ac8d321514
+zip_bytes: 59795
 fetch_calls_app_code: 0
 fetch_calls_service_worker: 1  (same-origin cache only)
-external_urls_in_code: 3
+external_urls_in_code: 4
 zip_deterministic: yes  (sorted entries, fixed 1980-01-01 timestamps, deflate 9)
 
 ## هاش كل ملف جوّه الزيب
 LICENSE                cd5a414549ee8ee945655239f7893af24fa24e8dce43dd10b1bbf9f7dbfb9a99
-NOTICE                 b2c437814134f77a97cb5eefb3401175a4e81941c1fdee8264e2d95b8d886a50
-README.md              ced4afe71cb9e1d0361179ea91df1227f49592d7f45f49779e246acb04f35793
+NOTICE                 bce65f050d655619fd9e14c0ae66167dd51742695615804d13f9796c3918ab5e
+README.md              c17844b8f81e38114ad7d0cb326533782e267ff57444a23bb6c6418fde9a1b11
 app.js                 71c79acdc1800b42c88a4cc544af3d5b71a3899772f1682ab899b7847216ec77
 fonts/OFL.txt          ca2a87ccd77d27626af4e895fd59c8410c9361088d95db4b53ffa0911897d10d
 fonts/cairo-400.woff2  1b36945f5f6a3d1fed3783999b887d0c56cfd66a41a04212a28aa79abbdff0e1
@@ -18,7 +18,7 @@ fonts/cairo-600.woff2  621909d2e4c8720d3af3a74028556956d343baaa5be48c47a0ad40660
 fonts/cairo-700.woff2  673212b4908a9a6366ad6beb8a8a58c91bc3cb7e6cc4802b315a240c2dd80eb9
 icon.svg               a5acda083f529c8c78a55d84bf7e8d179d81ee37da359bdd5b06ff991095bb6f
 index.html             842fc8f367aaa32c6dc317c806893e9bd650382233ea2a855ebaf60cd42fe2e4
-licenses.html          713ef8d23f84d48f2df11413001d7d8e338ae201be8e9717fcbee19cbd8d29b4
+licenses.html          a28e7c8b5010c2949cda23a29418201dd6ca0feb11680787c2de888a713ed7b2
 manifest.webmanifest   06819c46e2921f6104b8dce791d5a8fe45b7e585013c6ad7923ae1a8f204d40b
 privacy.html           205f8d5a551f285e69eb9737be372f3f82a5a8bce6ba0f3cf9fe02b710859b3c
 robots.txt             b3b553c909955e0000e324b6f54a34c9dc8ce3114dc15520b40ffb299d748641

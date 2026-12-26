@@ -40,3 +40,4 @@
 ## الترخيص
 - الكود: MIT — شوف `LICENSE`.
 - الخط: **Cairo** — SIL Open Font License 1.1 — شوف `fonts/OFL.txt` و`NOTICE`.
+- الخط مضمّن بإصداره المحدد (**Version 3.130**، بناء gftools، من Google Fonts CDN، مجموعة `arabic`) وكما هو من المصدر بدون تعديل — الإصدار والروابط وبصمات sha256 للثلاث ملفات كلها فى `NOTICE`.

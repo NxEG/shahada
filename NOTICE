@@ -5,8 +5,17 @@
 
 الخط:
   Cairo — Copyright 2009 The Cairo Project Authors
-  https://github.com/Gue3bara/Cairo
+  المستودع الرسمى: https://github.com/Gue3bara/Cairo
+  الإصدار المضمّن: Version 3.130 (بناء gftools)، مأخوذ من Google Fonts CDN
+  مسار البناء على الـCDN: https://fonts.gstatic.com/s/cairo/v31/
+  المجموعة الفرعية (subset): arabic
   SIL Open Font License, Version 1.1 — النص الكامل فى fonts/OFL.txt
-  الملفات المضمّنة: fonts/cairo-400.woff2 · cairo-600.woff2 · cairo-700.woff2
+
+  الملفات مضمّنة كما هى من المصدر الرسمى بدون أى تعديل ولا إعادة بناء
+  (نفس البايتات، متحقق بالـsha256 مقابل روابط الـCDN):
+
+    fonts/cairo-400.woff2  1b36945f5f6a3d1fed3783999b887d0c56cfd66a41a04212a28aa79abbdff0e1
+    fonts/cairo-600.woff2  621909d2e4c8720d3af3a74028556956d343baaa5be48c47a0ad406607fc6515
+    fonts/cairo-700.woff2  673212b4908a9a6366ad6beb8a8a58c91bc3cb7e6cc4802b315a240c2dd80eb9
 
 مفيش مكتبات تالتة ولا موارد خارجية.
